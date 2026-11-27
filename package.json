@@ -2,9 +2,9 @@
   "name": "university-lost-and-found-prototype",
   "version": "1.0.0",
   "description": "Interactive mobile-first prototype of University Management System (UMS) with Instant Match Lost & Found feature",
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "echo 'Static build ready'"
   },
   "keywords": [
     "design-thinking",
