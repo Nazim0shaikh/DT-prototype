@@ -2,6 +2,9 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
+const ROOT_DIR = path.join(__dirname, '..');
+const DEFAULT_PORT = parseInt(process.env.PORT, 10) || 3000;
+
 const MIME_TYPES = {
   '.html': 'text/html',
   '.css': 'text/css',
@@ -13,15 +16,15 @@ const MIME_TYPES = {
   '.ico': 'image/x-icon'
 };
 
-function handler(req, res) {
+const server = http.createServer((req, res) => {
   const parsedUrl = req.url.split('?')[0];
-  let filePath = path.join(__dirname, parsedUrl === '/' ? 'index.html' : parsedUrl);
+  let filePath = path.join(ROOT_DIR, parsedUrl === '/' ? 'index.html' : parsedUrl);
   const extname = String(path.extname(filePath)).toLowerCase();
   const contentType = MIME_TYPES[extname] || 'text/html';
 
   fs.readFile(filePath, (error, content) => {
     if (error) {
-      fs.readFile(path.join(__dirname, 'index.html'), (err, fallbackContent) => {
+      fs.readFile(path.join(ROOT_DIR, 'index.html'), (err, fallbackContent) => {
         if (err) {
           res.writeHead(500, { 'Content-Type': 'text/plain' });
           res.end('Error loading application');
@@ -35,16 +38,21 @@ function handler(req, res) {
       res.end(content, 'utf-8');
     }
   });
-}
+});
 
-// Export handler for Vercel / serverless runtime
-module.exports = handler;
+function startServer(port) {
+  server.listen(port, () => {
+    console.log(`University Mobile App Prototype is running at: http://localhost:${port}`);
+  });
 
-// When run directly with Node (e.g. `npm start` or `node server.js`)
-if (require.main === module) {
-  const PORT = process.env.PORT || 3000;
-  const server = http.createServer(handler);
-  server.listen(PORT, () => {
-    console.log(`University Mobile App Prototype is running at: http://localhost:${PORT}`);
+  server.on('error', (err) => {
+    if (err.code === 'EADDRINUSE') {
+      console.log(`Port ${port} in use, trying port ${port + 1}...`);
+      startServer(port + 1);
+    } else {
+      console.error(err);
+    }
   });
 }
+
+startServer(DEFAULT_PORT);

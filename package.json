@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "description": "Interactive mobile-first prototype of University Management System (UMS) with Instant Match Lost & Found feature",
   "scripts": {
-    "start": "node server.js",
-    "build": "echo 'Static build ready'"
+    "start": "node scripts/server.js"
   },
   "keywords": [
     "design-thinking",
