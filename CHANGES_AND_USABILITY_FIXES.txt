@@ -1,0 +1,66 @@
+USABILITY TESTING FIXES — WHAT CHANGED AND WHY
+================================================
+
+Summary of Reported Usability Issues (CP6.3 & CP6.4)
+----------------------------------------------------
+A total of 5 distinct usability issues were identified and severity-rated during user testing:
+1. Unclear possible-match notification / next action (Severity: Serious)
+2. Unclear reporting instructions (Severity: Medium)
+3. Insufficient matched-item details (Severity: Medium)
+4. Unclear verification requirements (Severity: Medium)
+5. Unclear collection guidance (Severity: Medium)
+
+
+Detailed Breakdown of Changes
+-----------------------------
+
+1. Issue: Unclear possible-match notification / next action (Serious)
+   - User Feedback: The main repeated hesitation occurred at the possible-match notification, where users were not immediately sure what would happen after opening it or what action to take next.
+   - What Changed:
+     * Updated the in-app notification toast (#instantMatchToast) to explicitly state the next step: "Next step: Compare found item details & verify ownership to claim it."
+     * Added a prominent "Review Match & Claim ->" action button and a "Later" dismiss button (which informs users the alert remains saved in the top-right Bell drawer).
+     * Extended the auto-hide duration from 8s to 12s so users have enough time to read and act on the alert.
+     * Updated the Bell Notification Drawer item and the "My Reported Items" card on the Lost & Found Hub to display clear next-action prompts ("Tap to compare details & claim ->").
+     * Added a "What to do next (Step 1 of 2)" guidance banner at the top of the Match Details screen and a "Step 2 Preview" note above the "Proceed to Claim Item" button.
+   - Why: Eliminates hesitation at the critical match-to-claim transition by making the outcome of tapping the notification and the two-step claim flow immediately obvious.
+
+2. Issue: Unclear reporting instructions (Medium)
+   - User Feedback: Some users wanted clearer reporting instructions before and while filling out the lost-item form.
+   - What Changed:
+     * Added a 3-step "How Lost & Found Works" overview card on the Lost & Found Hub (Screen 2).
+     * Added a "Reporting Instructions" banner at the top of the Report Lost Item form (Screen 3) explaining required fields (*), why unique marks matter for matching, and what happens after submission.
+     * Added inline helper hints under "Color & Identifying Details" and "Detailed Description / Context".
+   - Why: Sets clear expectations upfront and guides students to enter the specific identifying details needed for accurate automated matching.
+
+3. Issue: Insufficient matched-item details (Medium)
+   - User Feedback: A user requested more matched-item details, specifically the found location and date/time.
+   - What Changed:
+     * Added a structured metadata grid on the Match Details screen (Screen 6) displaying:
+       - Item Category
+       - Date & Time Found
+       - Found Location (building, floor, and nearby room/desk)
+       - Logged By / Current Custody Desk & Custody ID
+       - Status: Potential Match
+     * Updated JavaScript (triggerSimulatedInstantMatch & renderMatchDetails) so the simulated found item dynamically reflects the user's submitted item name, category, location, identifying details, and current date/time.
+     * Expanded "Your Lost Report Details" on Screen 6 to show item name, category, date/time lost, last seen location, and identifying notes side-by-side.
+   - Why: Gives students concrete evidence (where and when the item was found) so they can confidently confirm whether the matched item is theirs before claiming.
+
+4. Issue: Unclear verification requirements (Medium)
+   - User Feedback: Users wanted clearer information about what is required to verify ownership.
+   - What Changed:
+     * Replaced the generic notice on Screen 7 (Claim & Verification) with a bulleted "Ownership Verification Requirements" card listing the 3 specific requirements:
+       1. Physical University ID Card (matching student Reg No 12204589).
+       2. One unique, non-public ownership proof (e.g., Bluetooth device name, serial number, wallpaper, or hidden mark).
+       3. The Digital Claim Token generated upon submitting the claim request.
+     * Added helper text under the Ownership Proof input field explaining that security will verify this detail in person.
+   - Why: Removes uncertainty about what proof to provide in the app and what to bring to the security desk for handover.
+
+5. Issue: Unclear collection guidance (Medium)
+   - User Feedback: Users requested clearer collection location and time-limit information.
+   - What Changed:
+     * Updated the "Collection Location & Time Limit" card on Screen 7 to specify:
+       - Exact Office: Block 34, Ground Floor, Room 102 (Central Security & Lost/Found Desk, beside Main Entrance).
+       - Operating Hours: Mon - Sat, 9:00 AM - 5:00 PM (Closed Sundays & Holidays).
+       - Collection Time Limit: Highlighted pill stating "Please collect within 72 hours (3 working days) of claim submission. Unclaimed items move to Central Store after 14 days."
+     * Mirrored the exact location, hours, required items, and 72-hour hold limit inside the Claim Success Modal (#claimSuccessModal).
+   - Why: Ensures students know exactly where to go, when the desk is open, and the deadline to collect their item without missing their hold window.

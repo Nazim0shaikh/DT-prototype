@@ -1247,6 +1247,170 @@
       gap: 3px;
     }
 
+    .toast-action-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .toast-cta-btn {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      box-shadow: 0 2px 6px rgba(234, 88, 12, 0.4);
+    }
+
+    .toast-dismiss-btn {
+      background: rgba(255, 255, 255, 0.12);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Guidance & Instruction Banners */
+    .guide-banner {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 12px;
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .guide-banner-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .guide-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11.5px;
+      color: #78350f;
+      line-height: 1.35;
+    }
+
+    .guide-steps li {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .guide-step-num {
+      background: #f59e0b;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .form-hint {
+      font-size: 11px;
+      color: #6b7280;
+      line-height: 1.3;
+    }
+
+    .next-step-banner {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 11.5px;
+      color: #1e40af;
+      line-height: 1.4;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .detail-meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+      background: #ffffff;
+      border: 1px solid #f1e3d3;
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    .detail-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .detail-meta-item.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .detail-meta-label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #9a3412;
+      letter-spacing: 0.3px;
+    }
+
+    .detail-meta-val {
+      font-size: 12px;
+      font-weight: 600;
+      color: #1e293b;
+      line-height: 1.3;
+    }
+
+    .verify-req-list {
+      margin: 6px 0 0 0;
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11.5px;
+      color: #1e40af;
+    }
+
+    .time-limit-pill {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 7px 10px;
+      border-radius: 8px;
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
     /* SCREEN 6: MATCH DETAILS SCREEN */
     .match-details-page {
       padding: 14px 16px 140px 16px;
@@ -1601,6 +1765,118 @@
       font-size: 10px;
       color: #94a3b8;
     }
+
+    /* First-Registration Onboarding Awareness Modal */
+    .onboarding-modal {
+      display: none;
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.7);
+      backdrop-filter: blur(4px);
+      z-index: 2500;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .onboarding-modal.show {
+      display: flex;
+    }
+
+    .onboarding-card {
+      background: #fffefb;
+      border: 1.5px solid #fed7aa;
+      border-radius: 22px;
+      padding: 20px 18px;
+      width: 100%;
+      max-width: 350px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      animation: pop-modal 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .onboarding-badge {
+      align-self: flex-start;
+      background: #ffedd5;
+      color: #c2410c;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 12px;
+      letter-spacing: 0.3px;
+    }
+
+    .onboarding-feature-box {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+      border: 1.5px solid #fb923c;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .onboarding-feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #ea580c;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(234, 88, 12, 0.3);
+    }
+
+    .btn-secondary-outline {
+      width: 100%;
+      background: #ffffff;
+      color: #374151;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary-outline:hover {
+      background: #f9fafb;
+    }
+
+    .status-pill.pending {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    .status-pill.claimed {
+      background: #e0e7ff;
+      color: #3730a3;
+      border: 1px solid #a5b4fc;
+    }
+
+    .btn-mini-sim {
+      margin-top: 6px;
+      background: #fffbeb;
+      color: #b45309;
+      border: 1px solid #f59e0b;
+      border-radius: 7px;
+      padding: 4px 8px;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .btn-mini-sim:hover {
+      background: #fef3c7;
+    }
   </style>
 </head>
 <body>
@@ -1612,8 +1888,11 @@
       <span class="toolbar-title">Design Thinking: Instant Match Lost & Found</span>
     </div>
     <div class="toolbar-actions">
-      <button class="btn-tool sim-trigger" id="toolbarSimBtn" title="Instant Match Simulation">
-        ⚡ Simulate Instant Match
+      <button class="btn-tool sim-trigger" id="toolbarSimBtn" title="Simulate a pending or active item being found">
+        ⚡ Simulate Match Found
+      </button>
+      <button class="btn-tool" id="btnShowOnboarding" title="Preview First-Time Student Registration Awareness">
+        👋 Onboarding
       </button>
       <button class="btn-tool" id="btnToggleFrame">
         📱 Frame: <span id="frameModeText">Phone Bezel</span>
@@ -1672,7 +1951,13 @@
               <span class="toast-time">Just now</span>
             </div>
             <p class="toast-message" id="toastMsgText">A found item matching your report "boAt Airdopes 141" has been registered at Block 34 Security Desk.</p>
-            <span class="toast-cta">Tap to view match & verify &rarr;</span>
+            <p style="font-size:11px; color:#cbd5e1; line-height:1.3; margin-bottom:2px;">
+              <strong>Next step:</strong> Compare found item details &amp; verify ownership to claim it.
+            </p>
+            <div class="toast-action-row">
+              <button type="button" class="toast-cta-btn" id="btnToastReview">Review Match &amp; Claim &rarr;</button>
+              <button type="button" class="toast-dismiss-btn" id="btnToastDismiss">Later</button>
+            </div>
           </div>
         </div>
 
@@ -1686,6 +1971,38 @@
             <div id="drawerNotifList" style="overflow-y:auto; flex:1; display:flex; flex-direction:column; gap:8px;">
               <!-- Populated dynamically -->
             </div>
+          </div>
+        </div>
+
+        <!-- First-Time Student Registration / Onboarding Awareness Modal -->
+        <div class="onboarding-modal show" id="onboardingModal">
+          <div class="onboarding-card">
+            <span class="onboarding-badge">✨ NEW STUDENT REGISTRATION COMPLETE</span>
+            <div>
+              <h3 style="font-size:17px; font-weight:750; color:#1f2937; margin-bottom:4px;">Welcome to UMS, Aryan!</h3>
+              <p style="font-size:12px; color:#6b7280; line-height:1.4;">
+                Your student account (<strong>Reg No: 12204589</strong>) is active. Before you explore your classes, check out our newly integrated campus service:
+              </p>
+            </div>
+
+            <div class="onboarding-feature-box">
+              <div class="onboarding-feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              </div>
+              <div>
+                <div style="font-size:13.5px; font-weight:750; color:#7c2d12; margin-bottom:3px;">Campus Lost &amp; Found Hub</div>
+                <p style="font-size:11.5px; color:#9a3412; line-height:1.35;">
+                  Misplaced something on campus? File a 30-second report. If it's already at Security you'll match immediately—or your request stays <strong>Pending</strong> and alerts you the instant someone finds it!
+                </p>
+              </div>
+            </div>
+
+            <button class="btn-done-dashboard" style="margin-top:2px;" id="btnOnboardExplore">
+              Explore Lost &amp; Found Hub &rarr;
+            </button>
+            <button class="btn-secondary-outline" id="btnOnboardDashboard">
+              Got It, Go to Dashboard
+            </button>
           </div>
         </div>
 
@@ -2080,11 +2397,26 @@
               </div>
             </div>
 
+            <!-- Clear 3-Step Recovery Instructions -->
+            <div style="padding: 0 14px 12px;">
+              <div class="guide-banner">
+                <div class="guide-banner-title">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                  How Lost &amp; Found Works
+                </div>
+                <ul class="guide-steps">
+                  <li><span class="guide-step-num">1</span><span><strong>Report Once:</strong> Submit your lost item details &amp; last seen block.</span></li>
+                  <li><span class="guide-step-num">2</span><span><strong>Get Instant Match Alert:</strong> Tap the notification when a match is logged to compare details.</span></li>
+                  <li><span class="guide-step-num">3</span><span><strong>Verify &amp; Collect:</strong> Submit a claim &amp; collect from Block 34 Room 102 with your Student ID.</span></li>
+                </ul>
+              </div>
+            </div>
+
             <!-- Section: My Reported Items -->
             <div class="section-title-row">
               <span class="section-title">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
-                My Reported Items
+                My Lost Requests (Pending &amp; Matched)
               </span>
               <span class="section-link" onclick="goToStep(3)">+ New Report</span>
             </div>
@@ -2097,33 +2429,13 @@
             <div class="section-title-row">
               <span class="section-title">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
-                Recent Campus Registrations
+                Campus Found Registry (Already Logged)
               </span>
-              <span class="section-link" onclick="showQuickToast('Filtered: Showing Block 34 & Library')">Filter (All)</span>
+              <span class="section-link" id="btnHubReportFoundLink">+ Log Found</span>
             </div>
 
-            <div class="my-reports-list">
-              <div class="report-status-card" onclick="showQuickToast('Registration Ref: SEC-LPU-882')">
-                <div class="report-thumb">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line></svg>
-                </div>
-                <div class="report-info">
-                  <div class="report-name">Student RFID ID Card (Reg: 12109822)</div>
-                  <div class="report-meta">Found at: UniMall Ground Floor • 1h ago</div>
-                </div>
-                <span class="status-pill awaiting">At Security</span>
-              </div>
-
-              <div class="report-status-card" onclick="showQuickToast('Registration Ref: SEC-LPU-881')">
-                <div class="report-thumb">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
-                </div>
-                <div class="report-info">
-                  <div class="report-name">Fastrack Smart Watch (Black Strap)</div>
-                  <div class="report-meta">Found at: Central Library 2nd Floor • 3h ago</div>
-                </div>
-                <span class="status-pill awaiting">At Security</span>
-              </div>
+            <div class="my-reports-list" id="recentFoundContainer">
+              <!-- Dynamically populated from state.foundRegistry -->
             </div>
 
           </div>
@@ -2153,15 +2465,29 @@
                 <span class="verified-chip">✓ Verified Student</span>
               </div>
 
+              <!-- Reporting Instructions Banner -->
+              <div class="guide-banner">
+                <div class="guide-banner-title">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                  Reporting Instructions
+                </div>
+                <ul class="guide-steps">
+                  <li><span class="guide-step-num">1</span><span>Fields marked <strong style="color:#dc2626;">*</strong> are required for automatic matching.</span></li>
+                  <li><span class="guide-step-num">2</span><span>Include <strong>unique marks</strong> (stickers, case color, scratches) so security can confirm it is yours.</span></li>
+                  <li><span class="guide-step-num">3</span><span>Once submitted, you'll receive an in-app alert if a matching found item is registered.</span></li>
+                </ul>
+              </div>
+
               <!-- Quick Presets / Suggestions -->
               <div>
                 <span style="font-size:11px; font-weight:600; color:#6b7280; text-transform:uppercase;">Quick Presets:</span>
                 <div class="quick-chips">
-                  <span class="chip-item active" onclick="applyPreset('boAt Airdopes 141', 'Electronics', 'Block 34 (Computer Science)', 'Matte black case with red silicone tip on left earbud')">boAt Earbuds</span>
-                  <span class="chip-item" onclick="applyPreset('University Student ID Card', 'ID Cards & Docs', 'Central Library (Floor 2)', 'ID Card with blue LPU lanyard and reg # 12204589')">Student ID Card</span>
-                  <span class="chip-item" onclick="applyPreset('Casio FX-991CW Calculator', 'Study Material', 'Block 38 Labs', 'Black Scientific calculator with white slide cover')">Casio Calculator</span>
-                  <span class="chip-item" onclick="applyPreset('Dell 65W Laptop Charger', 'Electronics', 'UniMall Food Court', 'Black Type-C charger with velcro cable tie')">Laptop Charger</span>
+                  <span class="chip-item active" onclick="applyPreset('boAt Airdopes 141', 'Electronics', 'Block 34 (Computer Science)', 'Matte black case with red silicone tip on left earbud', this)">boAt Earbuds</span>
+                  <span class="chip-item" onclick="applyPreset('Casio FX-991CW Calculator', 'Study Material', 'Block 38 Robotics Lab', 'Black Scientific calculator with white slide cover', this)">Casio Calculator</span>
+                  <span class="chip-item" onclick="applyPreset('University Student ID Card', 'ID Cards & Docs', 'Central Library (Floor 2)', 'ID Card with blue lanyard and reg # 12204589', this)">Student ID Card</span>
+                  <span class="chip-item" onclick="applyPreset('Fastrack Smart Watch', 'Accessories', 'Central Library (Floor 2)', 'Black silicone strap smart watch', this)">Fastrack Watch (At Security)</span>
                 </div>
+                <span class="form-hint" style="display:block; margin-top:4px;">Note: <strong>Fastrack Watch</strong> is already in the Security Registry (instant match). All other items enter <strong>Pending</strong> until found.</span>
               </div>
 
               <!-- Item Name -->
@@ -2211,12 +2537,14 @@
               <div class="form-group">
                 <label class="form-label">Color & Identifying Details <span class="req">*</span></label>
                 <input type="text" class="form-input" id="inputColor" value="Matte black case, red silicone tip on left earbud" placeholder="e.g. Black matte finish, specific scratch, red lanyard">
+                <span class="form-hint">Tip: Specific marks help our match engine distinguish your item from similar ones.</span>
               </div>
 
               <!-- Description -->
               <div class="form-group">
                 <label class="form-label">Detailed Description / Context</label>
                 <textarea class="form-textarea" id="inputDesc" placeholder="Describe where you might have left it...">Left on desk near charging socket in Room 34-302 during DSA lab lecture.</textarea>
+                <span class="form-hint">Mention room number, floor, or nearby landmarks if remembered.</span>
               </div>
 
               <!-- Simulated Photo Attachment -->
@@ -2257,24 +2585,24 @@
           <!-- ================= SCREEN 4: CONFIRMATION SCREEN ================= -->
           <div class="screen-page" id="screen4">
             <div class="inner-header">
-              <button class="btn-back" onclick="goToStep(1)">
+              <button class="btn-back" onclick="goToStep(2)">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
               </button>
-              <h2 class="inner-header-title">Report Confirmed</h2>
+              <h2 class="inner-header-title">Report Status</h2>
               <div style="width:22px;"></div>
             </div>
 
             <div class="confirmation-page">
               
-              <div class="success-icon-badge">
+              <div class="success-icon-badge" id="confirmIconBadge">
                 <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
               </div>
 
-              <h2 class="confirm-title">Report Logged Successfully!</h2>
+              <h2 class="confirm-title" id="confirmHeading">Report Logged Successfully!</h2>
               <span class="confirm-ref-tag" id="confirmRefId">Ref: #UMS-LF-2026-8942</span>
 
-              <p class="confirm-text">
-                Your lost item report has been recorded in the central UMS database. Campus security guards, staff, and student desks have been notified to watch for this item.
+              <p class="confirm-text" id="confirmSubtext">
+                Your lost item report has been recorded in the central UMS database.
               </p>
 
               <!-- Summary Card -->
@@ -2294,26 +2622,103 @@
                 </div>
                 <div class="summary-row">
                   <span class="summary-label">Report Status:</span>
-                  <span class="summary-val" style="color:#d97706;">● Active - Awaiting Match</span>
+                  <span class="summary-val" id="sumStatusVal" style="color:#d97706;">⏳ Pending — Searching for Match</span>
                 </div>
               </div>
 
-              <!-- Interactive Demo Simulation Box -->
-              <div class="sim-box-callout">
-                <div class="sim-box-title">
-                  <span>⚡ Instant Match Simulation Engine</span>
+              <!-- Case A: Match Already Exists in Found Registry -->
+              <div class="sim-box-callout" id="existingMatchBox" style="display:none; background:linear-gradient(135deg, #ecfdf5, #d1fae5); border-color:#10b981;">
+                <div class="sim-box-title" style="color:#065f46;">
+                  <span>🎉 Matching Item Already at Security!</span>
                 </div>
-                <p class="sim-box-desc">
-                  Simulate campus security or another student registering a matching found item for your lost belongings.
+                <p class="sim-box-desc" style="color:#047857;">
+                  Our system found a matching item already logged in the Campus Found Registry. An instant match alert has been sent!
                 </p>
-                <button class="btn-instant-trigger" id="btnTriggerMatchNow">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
-                  Trigger Simulated Match Now (<span id="simCountdown">Auto in 4s</span>)
+                <button class="btn-proceed-claim" style="width:100%;" onclick="goToStep(6)">
+                  Review Match &amp; Claim &rarr;
                 </button>
               </div>
 
+              <!-- Case B: Pending Request (No Match Found Yet) -->
+              <div class="sim-box-callout" id="pendingSimBox">
+                <div class="sim-box-title">
+                  <span>⏳ Request Status: Pending</span>
+                </div>
+                <p class="sim-box-desc">
+                  No matching found item is registered yet. Your request stays <strong>Pending</strong> and will notify you the moment a student or security desk logs a match.
+                </p>
+                <button class="btn-instant-trigger" id="btnTriggerMatchNow">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  Simulate Someone Finding This Item Later
+                </button>
+              </div>
+
+              <button class="btn-secondary-outline" style="margin-bottom:8px;" onclick="goToStep(2)">
+                View My Pending Requests
+              </button>
               <button class="btn-secondary-link" onclick="goToStep(1)">
                 &larr; Return to Dashboard
+              </button>
+            </div>
+          </div>
+
+          <!-- ================= SCREEN FOUND: REPORT A FOUND ITEM ================= -->
+          <div class="screen-page" id="screenFound">
+            <div class="inner-header">
+              <button class="btn-back" onclick="goToStep(2)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <h2 class="inner-header-title">Report Found Item</h2>
+              <div style="width:22px;"></div>
+            </div>
+
+            <div class="form-wrapper">
+              <div class="guide-banner">
+                <div class="guide-banner-title">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                  Help Return a Belonging
+                </div>
+                <ul class="guide-steps">
+                  <li><span class="guide-step-num">1</span><span>Log the found item below and hand it over to the nearest Security Desk.</span></li>
+                  <li><span class="guide-step-num">2</span><span>If a student has a <strong>Pending Lost Request</strong> for this item, they will be notified instantly!</span></li>
+                </ul>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Found Item Name <span class="req">*</span></label>
+                <input type="text" class="form-input" id="foundInputName" placeholder="e.g. Casio FX-991CW Calculator, Student ID Card">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Item Category <span class="req">*</span></label>
+                <select class="form-select" id="foundInputCategory">
+                  <option value="Electronics">Electronics &amp; Gadgets</option>
+                  <option value="ID Cards & Docs">ID Cards &amp; Documents</option>
+                  <option value="Study Material">Books &amp; Study Materials</option>
+                  <option value="Bags & Wallets">Bags &amp; Wallets</option>
+                  <option value="Accessories">Keys &amp; Personal Accessories</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Found Campus Location <span class="req">*</span></label>
+                <select class="form-select" id="foundInputLocation">
+                  <option value="Block 34 (Computer Science)">Block 34 (Computer Science Dept)</option>
+                  <option value="Central Library (Floor 2)">Central Library (Floor 2)</option>
+                  <option value="UniMall Food Court">UniMall Food Court</option>
+                  <option value="Block 38 Labs">Block 38 Robotics Lab</option>
+                  <option value="Shanti Devi Mittal Auditorium">Shanti Devi Mittal Auditorium</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Identifying Details</label>
+                <input type="text" class="form-input" id="foundInputDetails" placeholder="e.g. Color, brand, sticker, or desk number">
+              </div>
+
+              <button class="btn-submit-report" id="btnSubmitFoundReport">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Register Found Item
               </button>
             </div>
           </div>
@@ -2330,6 +2735,14 @@
             </div>
 
             <div class="match-details-page">
+
+              <!-- Clear Next-Action Guidance Banner -->
+              <div class="next-step-banner">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="flex-shrink:0; margin-top:1px;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                <div>
+                  <strong>What to do next (Step 1 of 2):</strong> Compare the found item details below with your lost report. If it matches yours, tap <strong>"Proceed to Claim Item"</strong> to submit ownership proof and receive your collection pass.
+                </div>
+              </div>
               
               <!-- Match Confidence Banner -->
               <div class="match-confidence-card">
@@ -2347,7 +2760,7 @@
               <div class="comparison-container">
                 <div class="comparison-header">
                   <span>ITEM COMPARISON</span>
-                  <span style="color:#c2410c;">Status: Found in Custody</span>
+                  <span style="color:#c2410c;">Status: Potential Match</span>
                 </div>
 
                 <!-- Found Item Details (Registered by Security) -->
@@ -2359,24 +2772,43 @@
                     </div>
                     <div class="item-details-text">
                       <h4 id="matchFoundName">boAt True Wireless Earbuds (Black Case)</h4>
-                      <p><strong>Found Location:</strong> Block 34, 3rd Floor Corridor</p>
-                      <p><strong>Found by:</strong> Officer Rakesh Kumar (Security Desk)</p>
-                      <p><strong>Custody ID:</strong> <span style="color:#ea580c; font-weight:600;">SEC-B34-CUSTODY-89</span></p>
+                      <p id="matchFoundSummary">Matte black charging case with red silicone tip</p>
+                      <p><strong>Custody ID:</strong> <span id="matchCustodyId" style="color:#ea580c; font-weight:600;">SEC-B34-CUSTODY-89</span></p>
+                    </div>
+                  </div>
+
+                  <!-- Structured Found Item Metadata Grid -->
+                  <div class="detail-meta-grid">
+                    <div class="detail-meta-item">
+                      <span class="detail-meta-label">Category</span>
+                      <span class="detail-meta-val" id="matchFoundCategory">Electronics</span>
+                    </div>
+                    <div class="detail-meta-item">
+                      <span class="detail-meta-label">Date &amp; Time Found</span>
+                      <span class="detail-meta-val" id="matchFoundDateTime">Dec 3, 2026 • 11:45 AM</span>
+                    </div>
+                    <div class="detail-meta-item full-width">
+                      <span class="detail-meta-label">Found Location</span>
+                      <span class="detail-meta-val" id="matchFoundLocation">Block 34, 3rd Floor Corridor (near Room 302)</span>
+                    </div>
+                    <div class="detail-meta-item full-width">
+                      <span class="detail-meta-label">Logged By / Current Custody</span>
+                      <span class="detail-meta-val" id="matchFoundBy">Officer Rakesh Kumar • Block 34 Security Desk (Room 102)</span>
                     </div>
                   </div>
 
                   <div class="match-points-list">
                     <div class="match-point-item">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                      <span><strong>Category & Brand:</strong> Electronics (boAt Wireless Earbuds)</span>
+                      <span id="matchReasonCategory"><strong>Category &amp; Item:</strong> Electronics (Matches your reported item)</span>
                     </div>
                     <div class="match-point-item">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                      <span><strong>Proximity:</strong> Block 34 (Matches your last seen spot)</span>
+                      <span id="matchReasonLocation"><strong>Location Proximity:</strong> Block 34 (Matches your last seen spot)</span>
                     </div>
                     <div class="match-point-item">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                      <span><strong>Identifier:</strong> Matte black case with red accent/tip</span>
+                      <span id="matchReasonIdentifier"><strong>Identifying Details:</strong> Matte black case with red accent/tip</span>
                     </div>
                   </div>
                 </div>
@@ -2384,13 +2816,18 @@
                 <!-- Your Reported Item -->
                 <div class="item-match-row">
                   <div class="item-header-label">Your Lost Report Details</div>
-                  <div style="font-size:12px; color:#475569; line-height:1.4;">
-                    <p><strong>Item:</strong> <span id="matchYourItemName">boAt Airdopes 141 (Black)</span></p>
-                    <p><strong>Reported Lost:</strong> Today, 11:30 AM • Block 34 Lab</p>
-                    <p><strong>Notes:</strong> Matte black case, red silicone tip on left earbud</p>
+                  <div style="font-size:12px; color:#475569; line-height:1.45;">
+                    <p><strong>Item:</strong> <span id="matchYourItemName">boAt Airdopes 141 (Black)</span> (<span id="matchYourCategory">Electronics</span>)</p>
+                    <p><strong>Reported Lost:</strong> <span id="matchYourLostDateTime">Today, 11:30 AM</span> • <span id="matchYourLostLocation">Block 34 (Computer Science)</span></p>
+                    <p><strong>Identifying Notes:</strong> <span id="matchYourNotes">Matte black case, red silicone tip on left earbud</span></p>
                   </div>
                 </div>
 
+              </div>
+
+              <!-- Pre-Claim Info -->
+              <div style="background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:9px 12px; font-size:11.5px; color:#9a3412; line-height:1.35;">
+                <strong>Step 2 Preview:</strong> Tapping "Proceed to Claim" lets you enter 1 ownership proof (e.g., serial/lockscreen/unique mark) and book your collection at Block 34 Room 102.
               </div>
 
               <!-- Action Buttons -->
@@ -2419,21 +2856,26 @@
 
             <div class="claim-page">
 
-              <!-- Simulated Notice Box -->
-              <div class="claim-notice-box">
-                <div class="claim-notice-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+              <!-- Clear Ownership Verification Requirements -->
+              <div class="claim-notice-box" style="flex-direction:column; gap:6px;">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <div class="claim-notice-icon" style="margin-top:0;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                  </div>
+                  <strong style="font-size:12.5px; color:#1e40af;">Ownership Verification Requirements</strong>
                 </div>
-                <div class="claim-notice-text">
-                  <strong>Ownership Verification Required:</strong> For student security, campus protocol requires verification before releasing valuable items.
-                </div>
+                <ul class="verify-req-list">
+                  <li><strong>Physical University ID Card:</strong> Must match Reg No <code>12204589</code> at pickup.</li>
+                  <li><strong>1 Unique Ownership Proof:</strong> Provide a non-public detail below (e.g., Bluetooth device name, serial number, wallpaper, or hidden mark).</li>
+                  <li><strong>Digital Claim Token:</strong> Generated after submitting below; show it to the desk officer.</li>
+                </ul>
               </div>
 
               <!-- Student Claimer Verification Form -->
               <div class="verification-card">
                 <div class="verification-title">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                  Claimant Identification
+                  Claimant Identification &amp; Proof
                 </div>
 
                 <div class="form-group">
@@ -2448,33 +2890,38 @@
 
                 <div class="form-group">
                   <label class="form-label">Ownership Proof / Unique Detail <span class="req">*</span></label>
-                  <input type="text" class="form-input" id="inputClaimProof" value="Bluetooth Name: 'Aryan's Airdopes' / Serial ends with 418" placeholder="e.g. Device password, wallpaper, specific scratch">
+                  <input type="text" class="form-input" id="inputClaimProof" value="Bluetooth Name: 'Aryan's Airdopes' / Serial ends with 418" placeholder="e.g. Device password, wallpaper, serial number, hidden mark">
+                  <span class="form-hint">Security will verify this detail in person before handing over the item.</span>
                 </div>
               </div>
 
-              <!-- Designated Collection Office Details -->
+              <!-- Designated Collection Office Details with Time Limit -->
               <div class="office-info-card">
-                <div style="font-size:12px; font-weight:700; color:#1e293b; margin-bottom:4px;">
-                  Designated Collection Desk:
+                <div style="font-size:12.5px; font-weight:700; color:#1e293b; margin-bottom:2px;">
+                  Collection Location &amp; Time Limit
                 </div>
                 <div class="office-row">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                  <span>Block 34, Ground Floor Room 102 (Security Office)</span>
+                  <span><strong>Office:</strong> Block 34, Ground Floor, Room 102 (Central Security &amp; Lost/Found Desk, beside Main Entrance)</span>
                 </div>
                 <div class="office-row">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                  <span>Timings: Mon – Sat, 9:00 AM – 5:00 PM</span>
+                  <span><strong>Hours:</strong> Mon – Sat, 9:00 AM – 5:00 PM (Closed Sundays &amp; Holidays)</span>
                 </div>
                 <div class="office-row">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                  <span>Carry Physical University Student ID Card</span>
+                  <span><strong>Bring:</strong> Physical Student ID Card + Generated Claim Token</span>
+                </div>
+                <div class="time-limit-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="flex-shrink:0; margin-top:1px;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span><strong>Collection Time Limit:</strong> Please collect within <strong>72 hours (3 working days)</strong> of claim submission. Unclaimed items move to Central Store after 14 days.</span>
                 </div>
               </div>
 
               <!-- Submit Claim Button -->
               <button class="btn-proceed-claim" id="btnSubmitClaim" style="background:linear-gradient(135deg, #ff7444, #ea580c);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                Confirm & Submit Claim Request
+                Confirm &amp; Submit Claim Request
               </button>
 
             </div>
@@ -2487,8 +2934,8 @@
                 </div>
                 <h3 style="font-size:17px; font-weight:750; color:#1e293b; margin-bottom:6px;">Claim request submitted successfully!</h3>
                 
-                <p style="font-size:12.5px; color:#475569; line-height:1.4; margin-bottom:12px;">
-                  Please visit the designated Lost & Found office and verify ownership before collecting your item.
+                <p style="font-size:12.5px; color:#475569; line-height:1.4; margin-bottom:10px;">
+                  Please visit the designated Lost &amp; Found office and verify ownership before collecting your item.
                 </p>
 
                 <!-- QR Verification Code -->
@@ -2501,11 +2948,14 @@
                   </svg>
                 </div>
 
-                <div style="font-size:11px; font-weight:700; color:#ea580c; margin-bottom:4px;">
+                <div style="font-size:11px; font-weight:700; color:#ea580c; margin-bottom:6px;">
                   TOKEN: CLAIM-B34-9042
                 </div>
-                <div style="font-size:11px; color:#64748b; margin-bottom:14px;">
-                  Present this token along with your Student ID Card at Block 34 Room 102.
+                <div style="font-size:11px; color:#475569; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; text-align:left; line-height:1.4; margin-bottom:12px; width:100%;">
+                  <div><strong>Where:</strong> Block 34, Ground Floor, Room 102</div>
+                  <div><strong>Hours:</strong> Mon – Sat, 9:00 AM – 5:00 PM</div>
+                  <div><strong>Bring:</strong> Physical Student ID + this Token</div>
+                  <div style="color:#92400e; margin-top:2px;"><strong>Hold Limit:</strong> Collect within 72 hours (3 working days)</div>
                 </div>
 
                 <button class="btn-done-dashboard" onclick="closeClaimModalAndFinish()">
@@ -2579,36 +3029,104 @@
   </div> <!-- /app-viewport-wrapper -->
 
   <script>
+    function createInitialFoundRegistry() {
+      return [
+        {
+          custodyId: 'SEC-LPU-881',
+          name: 'Fastrack Smart Watch (Black Strap)',
+          keywords: ['fastrack', 'smartwatch'],
+          category: 'Accessories',
+          foundLocation: 'Central Library 2nd Floor',
+          foundBy: 'Officer Rakesh Kumar • Central Security Desk (Room 102)',
+          foundTime: 'Today • 11:45 AM',
+          details: 'Black silicone strap smart watch'
+        },
+        {
+          custodyId: 'SEC-LPU-882',
+          name: 'Student RFID ID Card (Reg: 12109822)',
+          keywords: ['12109822'],
+          category: 'ID Cards & Docs',
+          foundLocation: 'UniMall Ground Floor',
+          foundBy: 'Officer Vikram Singh • UniMall Desk',
+          foundTime: '1h ago',
+          details: 'University RFID card belonging to Reg # 12109822'
+        },
+        {
+          custodyId: 'SEC-LPU-883',
+          name: 'Wildcraft Blue Backpack (15L)',
+          keywords: ['wildcraft', 'backpack'],
+          category: 'Bags & Wallets',
+          foundLocation: 'Shanti Devi Mittal Auditorium',
+          foundBy: 'Auditorium Staff • Block 34 Desk',
+          foundTime: '2h ago',
+          details: 'Navy blue backpack with side bottle pocket'
+        }
+      ];
+    }
+
     // State Store
     const state = {
       currentStep: 1,
-      hasSubmittedReport: false,
       hasTriggeredMatch: false,
       hasClaimed: false,
       notificationCount: 20,
+      foundRegistry: createInitialFoundRegistry(),
+      lostReports: [],
+      selectedReportId: null,
       activeReport: {
         id: 'LF-2026-8942',
         name: 'boAt Airdopes 141 (Black)',
         category: 'Electronics',
         location: 'Block 34 (Computer Science)',
-        date: '2026-11-28',
+        date: '2026-12-06',
         time: '11:30',
         color: 'Matte black case, red silicone tip on left earbud',
         desc: 'Left on desk near charging socket in Room 34-302 during DSA lab lecture.',
-        hasPhoto: true
+        hasPhoto: true,
+        status: 'matched',
+        matchedItem: null
       },
       matchedFoundItem: {
         custodyId: 'SEC-B34-CUSTODY-89',
-        name: 'boAt True Wireless Earbuds (Black Case)',
+        name: 'boAt Airdopes 141 (Black Case)',
         category: 'Electronics',
         foundLocation: 'Block 34, 3rd Floor Corridor (near Room 302)',
-        foundBy: 'Officer Rakesh Kumar (Security Desk)',
-        foundTime: 'Today, 11:45 AM',
+        foundBy: 'Officer Rakesh Kumar • Block 34 Security Desk (Room 102)',
+        foundTime: 'Today • 11:45 AM',
         matchScore: '98%',
-        details: 'Matte black case with distinctive red earbud tip matching registered student report.'
-      },
-      simTimer: null
+        details: 'Matte black charging case with red silicone tip on left earbud'
+      }
     };
+
+    // Helper: get currently active/selected report
+    function getSelectedReport() {
+      if (state.selectedReportId) {
+        const found = state.lostReports.find(r => r.id === state.selectedReportId);
+        if (found) return found;
+      }
+      return state.lostReports[0] || state.activeReport;
+    }
+
+    // Matching Engine: checks if a lost report matches a found item in registry
+    function itemsMatch(lostReport, foundItem) {
+      const stopWords = new Set(['university', 'student', 'item', 'card', 'black', 'white', 'blue', 'red', 'lost', 'found', 'with', 'and', 'the', 'for', 'case']);
+      const lostText = `${lostReport.name} ${lostReport.color}`.toLowerCase();
+      const foundText = `${foundItem.name} ${foundItem.details || ''}`.toLowerCase();
+
+      // If foundItem has explicit keywords, check if any keyword matches lostText
+      if (Array.isArray(foundItem.keywords) && foundItem.keywords.length > 0) {
+        return foundItem.keywords.some(kw => lostText.includes(kw.toLowerCase()));
+      }
+
+      // Otherwise compare significant words (>= 3 chars, not stopWords)
+      const lostWords = lostReport.name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !stopWords.has(w));
+      const foundWords = foundText.split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !stopWords.has(w));
+      return lostWords.some(w => foundWords.includes(w));
+    }
+
+    function findMatchInRegistry(lostReport) {
+      return state.foundRegistry.find(f => itemsMatch(lostReport, f)) || null;
+    }
 
     // Synthesize Soft Notification Chime via Web Audio API (zero external dependencies)
     function playChime() {
@@ -2617,19 +3135,18 @@
         if (!AudioContext) return;
         const ctx = new AudioContext();
         
-        // Two-tone friendly chime
         const now = ctx.currentTime;
         const osc1 = ctx.createOscillator();
         const osc2 = ctx.createOscillator();
         const gainNode = ctx.createGain();
 
         osc1.type = 'sine';
-        osc1.frequency.setValueAtTime(587.33, now); // D5
-        osc1.frequency.setValueAtTime(880, now + 0.12); // A5
+        osc1.frequency.setValueAtTime(587.33, now);
+        osc1.frequency.setValueAtTime(880, now + 0.12);
 
         osc2.type = 'triangle';
-        osc2.frequency.setValueAtTime(440, now); // A4
-        osc2.frequency.setValueAtTime(659.25, now + 0.12); // E5
+        osc2.frequency.setValueAtTime(440, now);
+        osc2.frequency.setValueAtTime(659.25, now + 0.12);
 
         gainNode.gain.setValueAtTime(0, now);
         gainNode.gain.linearRampToValueAtTime(0.2, now + 0.04);
@@ -2649,15 +3166,15 @@
     }
 
     // Step Navigation Function
-    function goToStep(stepNum) {
-      state.currentStep = stepNum;
+    function goToStep(stepId) {
+      state.currentStep = stepId;
 
-      // Update Screen Pages
       document.querySelectorAll('.screen-page').forEach(page => {
         page.classList.remove('active');
       });
 
-      const targetPage = document.getElementById('screen' + stepNum);
+      const targetId = stepId === 'Found' ? 'screenFound' : 'screen' + stepId;
+      const targetPage = document.getElementById(targetId);
       if (targetPage) {
         targetPage.classList.add('active');
         targetPage.scrollTop = 0;
@@ -2667,102 +3184,195 @@
         scrollBox.scrollTop = 0;
       }
 
-      // Update Stepper Buttons
       document.querySelectorAll('.step-btn').forEach(btn => {
-        btn.classList.toggle('current', parseInt(btn.dataset.step) === stepNum);
+        btn.classList.toggle('current', parseInt(btn.dataset.step) === stepId);
       });
 
-      // Update Bottom Nav Tab Highlights
       const tabDash = document.getElementById('tabDashboard');
-      if (stepNum === 1) {
+      if (stepId === 1) {
         tabDash.classList.add('active');
       } else {
         tabDash.classList.remove('active');
       }
 
-      // Screen specific setups
-      if (stepNum === 2) {
+      if (stepId === 2) {
         renderMyReportsList();
+        renderRecentFoundList();
       }
 
-      if (stepNum === 4 && !state.hasTriggeredMatch) {
-        startSimCountdown();
+      if (stepId === 4) {
+        renderConfirmationScreen();
       }
 
-      if (stepNum === 5) {
+      if (stepId === 5) {
         triggerSimulatedInstantMatch();
       }
 
-      if (stepNum === 6) {
+      if (stepId === 6) {
         renderMatchDetails();
       }
     }
 
-    // Render My Reports list in Screen 2
+    // Render Confirmation / Status Screen (Screen 4)
+    function renderConfirmationScreen() {
+      const r = getSelectedReport();
+      document.getElementById('confirmRefId').innerText = `Ref: #UMS-${r.id}`;
+      document.getElementById('sumItemName').innerText = r.name;
+      document.getElementById('sumCategory').innerText = r.category;
+      document.getElementById('sumLocation').innerText = r.location;
+
+      const iconBadge = document.getElementById('confirmIconBadge');
+      const heading = document.getElementById('confirmHeading');
+      const subtext = document.getElementById('confirmSubtext');
+      const statusVal = document.getElementById('sumStatusVal');
+      const existingBox = document.getElementById('existingMatchBox');
+      const pendingBox = document.getElementById('pendingSimBox');
+
+      if (r.status === 'matched') {
+        iconBadge.style.background = 'linear-gradient(135deg, #10b981, #059669)';
+        heading.innerText = 'Match Found in Registry!';
+        subtext.innerText = 'Good news! A found item matching your report is already logged at campus security. Review the details below to claim it.';
+        statusVal.innerText = '🔔 Potential Match Found!';
+        statusVal.style.color = '#059669';
+        existingBox.style.display = 'flex';
+        pendingBox.style.display = 'none';
+      } else if (r.status === 'claimed') {
+        iconBadge.style.background = 'linear-gradient(135deg, #6366f1, #4f46e5)';
+        heading.innerText = 'Claim Submitted';
+        subtext.innerText = 'Your claim request has been submitted. Visit Block 34 Room 102 with your Student ID to collect.';
+        statusVal.innerText = '✓ Claimed — Ready for Pickup';
+        statusVal.style.color = '#4f46e5';
+        existingBox.style.display = 'none';
+        pendingBox.style.display = 'none';
+      } else {
+        iconBadge.style.background = 'linear-gradient(135deg, #f59e0b, #d97706)';
+        heading.innerText = 'Request Saved as Pending';
+        subtext.innerText = 'No matching found item has been registered yet. Your request is now Pending in the UMS queue and will alert you as soon as a match is reported.';
+        statusVal.innerText = '⏳ Pending — Searching for Match';
+        statusVal.style.color = '#d97706';
+        existingBox.style.display = 'none';
+        pendingBox.style.display = 'flex';
+      }
+    }
+
+    // Render My Lost Requests list in Screen 2
     function renderMyReportsList() {
       const container = document.getElementById('myReportsContainer');
       if (!container) return;
 
-      if (!state.hasSubmittedReport) {
+      if (state.lostReports.length === 0) {
         container.innerHTML = `
           <div style="background:#fff; border:1px dashed #fed7aa; border-radius:12px; padding:16px; text-align:center; color:#9a3412;">
-            <p style="font-size:12px; margin-bottom:6px;">No active lost reports filed yet.</p>
+            <p style="font-size:12px; margin-bottom:6px;">No active or pending lost requests yet.</p>
             <button onclick="goToStep(3)" style="background:#ea580c; color:#fff; border:none; padding:6px 12px; border-radius:8px; font-size:11.5px; font-weight:600; cursor:pointer;">
-              + File Lost Item Report
+              + Report a Lost Item
             </button>
           </div>
         `;
         return;
       }
 
-      const matchFound = state.hasTriggeredMatch;
-      container.innerHTML = `
-        <div class="report-status-card" onclick="handleReportCardClick()">
-          <div class="report-thumb">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"></path></svg>
+      container.innerHTML = state.lostReports.map(r => {
+        const isMatched = r.status === 'matched';
+        const isClaimed = r.status === 'claimed';
+        const pillClass = isClaimed ? 'claimed' : (isMatched ? 'matched' : 'pending');
+        const pillText = isClaimed ? '✓ Claimed' : (isMatched ? '🔔 Match Found!' : '⏳ Pending');
+
+        return `
+          <div class="report-status-card" onclick="openReportById('${r.id}')">
+            <div class="report-thumb">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"></path></svg>
+            </div>
+            <div class="report-info">
+              <div class="report-name">${r.name}</div>
+              <div class="report-meta">Ref: #${r.id} • ${r.location}</div>
+              ${isMatched ? '<div style="font-size:10.5px; color:#15803d; font-weight:600; margin-top:2px;">Tap to compare details &amp; claim &rarr;</div>' : ''}
+              ${r.status === 'pending' ? `<button type="button" class="btn-mini-sim" onclick="event.stopPropagation(); simulateFoundForReport('${r.id}')">⚡ Simulate Found Later</button>` : ''}
+            </div>
+            <span class="status-pill ${pillClass}">${pillText}</span>
           </div>
-          <div class="report-info">
-            <div class="report-name">${state.activeReport.name}</div>
-            <div class="report-meta">Ref: #${state.activeReport.id} • ${state.activeReport.location}</div>
-          </div>
-          <span class="status-pill ${matchFound ? 'matched' : 'awaiting'}">
-            ${matchFound ? '🔔 Match Found!' : '● Awaiting Match'}
-          </span>
-        </div>
-      `;
+        `;
+      }).join('');
     }
 
-    function handleReportCardClick() {
-      if (state.hasTriggeredMatch) {
+    // Render Campus Found Registry list in Screen 2
+    function renderRecentFoundList() {
+      const container = document.getElementById('recentFoundContainer');
+      if (!container) return;
+
+      container.innerHTML = state.foundRegistry.map(item => `
+        <div class="report-status-card" onclick="showQuickToast('Custody Ref: ${item.custodyId} (${item.foundLocation})')">
+          <div class="report-thumb">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+          </div>
+          <div class="report-info">
+            <div class="report-name">${item.name}</div>
+            <div class="report-meta">Found at: ${item.foundLocation} • ${item.foundTime}</div>
+          </div>
+          <span class="status-pill awaiting">At Security</span>
+        </div>
+      `).join('');
+    }
+
+    function openReportById(reportId) {
+      state.selectedReportId = reportId;
+      const r = getSelectedReport();
+      state.activeReport = r;
+      if (r.status === 'matched') {
+        state.matchedFoundItem = r.matchedItem || state.matchedFoundItem;
         goToStep(6);
       } else {
         goToStep(4);
       }
     }
 
-    // Auto Countdown Timer for Simulation on Screen 4
-    function startSimCountdown() {
-      if (state.simTimer) clearInterval(state.simTimer);
-      let count = 4;
-      const countEl = document.getElementById('simCountdown');
-      if (countEl) countEl.innerText = `Auto in ${count}s`;
+    // Simulate a pending lost item later being found & registered
+    function simulateFoundForReport(reportId) {
+      const r = state.lostReports.find(rep => rep.id === reportId) || getSelectedReport();
+      state.selectedReportId = r.id;
+      state.activeReport = r;
 
-      state.simTimer = setInterval(() => {
-        count--;
-        if (countEl) countEl.innerText = `Auto in ${count}s`;
-        if (count <= 0) {
-          clearInterval(state.simTimer);
-          triggerSimulatedInstantMatch();
-        }
-      }, 1000);
+      const now = new Date();
+      const formattedDate = now.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+      const formattedTime = now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+
+      const newFoundItem = {
+        custodyId: 'SEC-B34-' + Math.floor(100 + Math.random() * 900),
+        name: r.name.includes('boAt') ? 'boAt Airdopes 141 (Black Case)' : `Found ${r.name}`,
+        keywords: r.name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 3),
+        category: r.category,
+        foundLocation: `${r.location} — Security Desk`,
+        foundBy: 'Officer Rakesh Kumar • Block 34 Security Desk (Room 102)',
+        foundTime: `${formattedDate} • ${formattedTime}`,
+        matchScore: '98%',
+        details: r.color
+      };
+
+      // Add to registry if not already present
+      if (!state.foundRegistry.some(f => f.custodyId === newFoundItem.custodyId)) {
+        state.foundRegistry.unshift(newFoundItem);
+      }
+
+      r.status = 'matched';
+      r.matchedItem = newFoundItem;
+      state.matchedFoundItem = newFoundItem;
+
+      triggerMatchNotification(r, newFoundItem);
+
+      if (state.currentStep === 2) {
+        renderMyReportsList();
+        renderRecentFoundList();
+      } else if (state.currentStep === 4) {
+        renderConfirmationScreen();
+      }
     }
 
-    // TRIGGER SIMULATED INSTANT MATCH (Screen 5 Requirement)
-    function triggerSimulatedInstantMatch() {
-      if (state.simTimer) clearInterval(state.simTimer);
+    // Trigger Instant Match Notification (Screen 5)
+    function triggerMatchNotification(report, foundItem) {
       state.hasTriggeredMatch = true;
+      state.activeReport = report;
+      state.matchedFoundItem = foundItem;
 
-      // Update bell count from 20 to 21
       state.notificationCount = 21;
       const bellEl = document.getElementById('bellBadgeCount');
       if (bellEl) {
@@ -2770,39 +3380,70 @@
         bellEl.classList.add('pulsing');
       }
 
-      // Update Grid Badge on Dashboard
       const gridBadge = document.getElementById('lfGridBadge');
       if (gridBadge) {
         gridBadge.innerText = '1 MATCH';
         gridBadge.style.background = 'linear-gradient(135deg, #10b981, #059669)';
       }
 
-      // Play soft audio chime
       playChime();
 
-      // Show In-App Drop-Down Banner
       const toast = document.getElementById('instantMatchToast');
       const toastMsg = document.getElementById('toastMsgText');
       if (toastMsg) {
-        toastMsg.innerText = `A found item matching your report "${state.activeReport.name}" has been registered at Block 34 Security Desk.`;
+        toastMsg.innerText = `Found "${foundItem.name}" at ${foundItem.foundLocation} (${foundItem.foundTime}).`;
       }
       if (toast) {
         toast.classList.add('show');
       }
 
-      // Add to notification list in drawer
       updateNotificationDrawer();
 
-      // Auto dismiss banner after 8s if not clicked, but keep notification active
       setTimeout(() => {
         if (toast) toast.classList.remove('show');
-      }, 8000);
+      }, 12000);
+    }
+
+    // Toolbar / Step 5 simulation fallback
+    function triggerSimulatedInstantMatch() {
+      if (state.lostReports.length === 0) {
+        showQuickToast('Report a lost item first (Screen 3) to simulate a match');
+        return;
+      }
+      const pending = state.lostReports.find(r => r.status === 'pending');
+      if (pending) {
+        simulateFoundForReport(pending.id);
+        return;
+      }
+      const r = getSelectedReport();
+      if (!r.matchedItem) {
+        simulateFoundForReport(r.id);
+      } else {
+        triggerMatchNotification(r, r.matchedItem);
+      }
     }
 
     // Render Match Details (Screen 6)
     function renderMatchDetails() {
-      document.getElementById('matchYourItemName').innerText = state.activeReport.name;
-      document.getElementById('matchFoundName').innerText = state.matchedFoundItem.name;
+      const r = getSelectedReport();
+      const m = r.matchedItem || state.matchedFoundItem;
+      document.getElementById('matchFoundName').innerText = m.name;
+      document.getElementById('matchFoundSummary').innerText = m.details;
+      document.getElementById('matchCustodyId').innerText = m.custodyId;
+      document.getElementById('matchFoundCategory').innerText = m.category;
+      document.getElementById('matchFoundDateTime').innerText = m.foundTime;
+      document.getElementById('matchFoundLocation').innerText = m.foundLocation;
+      document.getElementById('matchFoundBy').innerText = m.foundBy;
+
+      document.getElementById('matchReasonCategory').innerHTML = `<strong>Category &amp; Item:</strong> ${m.category} (Matches "${r.name}")`;
+      document.getElementById('matchReasonLocation').innerHTML = `<strong>Location Proximity:</strong> ${r.location} (Matches your last seen spot)`;
+      document.getElementById('matchReasonIdentifier').innerHTML = `<strong>Identifying Details:</strong> ${r.color}`;
+
+      document.getElementById('matchYourItemName').innerText = r.name;
+      document.getElementById('matchYourCategory').innerText = r.category;
+      document.getElementById('matchYourLostDateTime').innerText = `${r.date} • ${r.time}`;
+      document.getElementById('matchYourLostLocation').innerText = r.location;
+      document.getElementById('matchYourNotes').innerText = r.color;
     }
 
     // Notification Drawer
@@ -2812,13 +3453,15 @@
 
       let itemsHtml = '';
       if (state.hasTriggeredMatch) {
+        const r = getSelectedReport();
+        const m = r.matchedItem || state.matchedFoundItem;
         itemsHtml += `
           <div class="notif-item highlight" onclick="closeDrawerAndGoMatch()">
             <div style="color:#ea580c; font-size:18px;">🔔</div>
             <div>
               <div style="font-size:12.5px; font-weight:700; color:#9a3412;">Potential Match Found!</div>
-              <div style="font-size:11.5px; color:#475569;">A found item matching "${state.activeReport.name}" was registered at Block 34 Security Desk.</div>
-              <div style="font-size:10px; color:#ea580c; font-weight:600; margin-top:2px;">Tap to view details & verify &rarr;</div>
+              <div style="font-size:11.5px; color:#475569;">A found item matching "${r.name}" was logged at ${m.foundLocation} (${m.foundTime}).</div>
+              <div style="font-size:10.5px; color:#ea580c; font-weight:700; margin-top:4px;">Next step: Tap to compare details &amp; claim &rarr;</div>
             </div>
           </div>
         `;
@@ -2856,15 +3499,14 @@
     }
 
     // Apply Presets in Screen 3
-    function applyPreset(name, category, location, colorDesc) {
+    function applyPreset(name, category, location, colorDesc, el) {
       document.getElementById('inputItemName').value = name;
       document.getElementById('inputCategory').value = category;
       document.getElementById('inputLocation').value = location;
       document.getElementById('inputColor').value = colorDesc;
 
-      // Update Chip Visuals
       document.querySelectorAll('.chip-item').forEach(c => c.classList.remove('active'));
-      event.target.classList.add('active');
+      if (el) el.classList.add('active');
     }
 
     function toggleSimPhoto() {
@@ -2910,6 +3552,8 @@
 
     function closeClaimModalAndFinish() {
       document.getElementById('claimSuccessModal').classList.remove('show');
+      const r = getSelectedReport();
+      r.status = 'claimed';
       goToStep(1);
       showQuickToast('Claim Pass saved to student profile');
     }
@@ -2917,7 +3561,6 @@
     // Event Listeners
     document.addEventListener('DOMContentLoaded', () => {
 
-      // Update Live Clock
       function updateClock() {
         const d = new Date();
         const hrs = String(d.getHours()).padStart(2, '0');
@@ -2927,6 +3570,19 @@
       }
       updateClock();
       setInterval(updateClock, 30000);
+
+      // Onboarding Awareness Modal Actions
+      document.getElementById('btnOnboardExplore').addEventListener('click', () => {
+        document.getElementById('onboardingModal').classList.remove('show');
+        goToStep(2);
+      });
+      document.getElementById('btnOnboardDashboard').addEventListener('click', () => {
+        document.getElementById('onboardingModal').classList.remove('show');
+      });
+      document.getElementById('btnShowOnboarding').addEventListener('click', () => {
+        goToStep(1);
+        document.getElementById('onboardingModal').classList.add('show');
+      });
 
       // Card Lost & Found click on Dashboard
       document.getElementById('cardLostFound').addEventListener('click', () => {
@@ -2938,26 +3594,88 @@
         goToStep(3);
       });
       document.getElementById('btnGoReportFound').addEventListener('click', () => {
-        showQuickToast('Found item registration: Hand over to nearest Security Desk');
+        goToStep('Found');
+      });
+      document.getElementById('btnHubReportFoundLink').addEventListener('click', () => {
+        goToStep('Found');
       });
 
-      // Submit Report Button (Screen 3 -> 4)
+      // Submit Lost Report Button (Screen 3 -> 4): checks Found Registry first!
       document.getElementById('btnSubmitReport').addEventListener('click', () => {
-        state.activeReport.name = document.getElementById('inputItemName').value || 'boAt Airdopes 141 (Black)';
-        state.activeReport.category = document.getElementById('inputCategory').value;
-        state.activeReport.location = document.getElementById('inputLocation').value;
-        state.activeReport.date = document.getElementById('inputDate').value;
-        state.activeReport.time = document.getElementById('inputTime').value;
-        state.activeReport.color = document.getElementById('inputColor').value;
-        state.activeReport.desc = document.getElementById('inputDesc').value;
-        state.hasSubmittedReport = true;
+        const newReport = {
+          id: 'LF-2026-' + Math.floor(1000 + Math.random() * 9000),
+          name: (document.getElementById('inputItemName').value || '').trim() || 'boAt Airdopes 141 (Black)',
+          category: document.getElementById('inputCategory').value,
+          location: document.getElementById('inputLocation').value,
+          date: document.getElementById('inputDate').value,
+          time: document.getElementById('inputTime').value,
+          color: (document.getElementById('inputColor').value || '').trim() || 'No extra details',
+          desc: document.getElementById('inputDesc').value,
+          hasPhoto: state.activeReport.hasPhoto,
+          status: 'pending',
+          matchedItem: null
+        };
 
-        // Update Confirmation Screen details
-        document.getElementById('sumItemName').innerText = state.activeReport.name;
-        document.getElementById('sumCategory').innerText = state.activeReport.category;
-        document.getElementById('sumLocation').innerText = state.activeReport.location;
+        const existingMatch = findMatchInRegistry(newReport);
+        if (existingMatch) {
+          newReport.status = 'matched';
+          newReport.matchedItem = existingMatch;
+          state.matchedFoundItem = existingMatch;
+        }
+
+        state.lostReports.unshift(newReport);
+        state.selectedReportId = newReport.id;
+        state.activeReport = newReport;
 
         goToStep(4);
+
+        // Only trigger instant notification if the item actually exists in Found Registry!
+        if (existingMatch) {
+          setTimeout(() => {
+            triggerMatchNotification(newReport, existingMatch);
+          }, 500);
+        } else {
+          showQuickToast('Saved as Pending — we will alert you when found');
+        }
+      });
+
+      // Submit Found Item Button (ScreenFound -> matches Pending Lost Requests!)
+      document.getElementById('btnSubmitFoundReport').addEventListener('click', () => {
+        const name = (document.getElementById('foundInputName').value || '').trim();
+        if (!name) {
+          showQuickToast('Please enter the found item name');
+          return;
+        }
+        const now = new Date();
+        const foundItem = {
+          custodyId: 'SEC-USR-' + Math.floor(100 + Math.random() * 900),
+          name: name,
+          category: document.getElementById('foundInputCategory').value,
+          foundLocation: document.getElementById('foundInputLocation').value,
+          foundBy: 'Student / Security Desk Registration',
+          foundTime: `${now.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })} • ${now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}`,
+          matchScore: '96%',
+          details: (document.getElementById('foundInputDetails').value || '').trim() || 'Logged via UMS Found Item form'
+        };
+
+        state.foundRegistry.unshift(foundItem);
+        document.getElementById('foundInputName').value = '';
+        document.getElementById('foundInputDetails').value = '';
+
+        // Check if any Pending lost report matches this newly found item
+        const matchedPending = state.lostReports.find(r => r.status === 'pending' && itemsMatch(r, foundItem));
+        goToStep(2);
+
+        if (matchedPending) {
+          matchedPending.status = 'matched';
+          matchedPending.matchedItem = foundItem;
+          state.selectedReportId = matchedPending.id;
+          renderMyReportsList();
+          renderRecentFoundList();
+          triggerMatchNotification(matchedPending, foundItem);
+        } else {
+          showQuickToast('Found item registered in Campus Found Registry');
+        }
       });
 
       // Simulation trigger buttons
@@ -2965,13 +3683,24 @@
         triggerSimulatedInstantMatch();
       });
       document.getElementById('btnTriggerMatchNow').addEventListener('click', () => {
-        triggerSimulatedInstantMatch();
+        const r = getSelectedReport();
+        simulateFoundForReport(r.id);
       });
 
-      // Toast click takes directly to Match Details
+      // Toast click or Review button takes directly to Match Details
       document.getElementById('toastClickArea').addEventListener('click', () => {
         document.getElementById('instantMatchToast').classList.remove('show');
         goToStep(6);
+      });
+      document.getElementById('btnToastReview').addEventListener('click', (e) => {
+        e.stopPropagation();
+        document.getElementById('instantMatchToast').classList.remove('show');
+        goToStep(6);
+      });
+      document.getElementById('btnToastDismiss').addEventListener('click', (e) => {
+        e.stopPropagation();
+        document.getElementById('instantMatchToast').classList.remove('show');
+        showQuickToast('Saved in Bell Notifications (top right)');
       });
 
       // Stepper button clicks
@@ -3012,12 +3741,13 @@
 
       // Reset Demo
       document.getElementById('btnResetDemo').addEventListener('click', () => {
-        if (state.simTimer) clearInterval(state.simTimer);
         state.currentStep = 1;
-        state.hasSubmittedReport = false;
         state.hasTriggeredMatch = false;
         state.hasClaimed = false;
         state.notificationCount = 20;
+        state.foundRegistry = createInitialFoundRegistry();
+        state.lostReports = [];
+        state.selectedReportId = null;
 
         document.getElementById('bellBadgeCount').innerText = '20';
         document.getElementById('bellBadgeCount').classList.remove('pulsing');
@@ -3032,7 +3762,8 @@
         if (toast) toast.classList.remove('show');
 
         goToStep(1);
-        showQuickToast('Prototype reset to initial state');
+        document.getElementById('onboardingModal').classList.add('show');
+        showQuickToast('Prototype reset to initial registration state');
       });
 
       // Hamburger Menu
@@ -3040,8 +3771,9 @@
         showQuickToast('UMS Menu: Student Profile (Aryan Sharma - 12204589)');
       });
 
-      // Render initial reports list
+      // Render initial lists
       renderMyReportsList();
+      renderRecentFoundList();
     });
   </script>
 </body>
